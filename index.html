@@ -1,0 +1,573 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ELSEWHERE | Impossible Worlds</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<style>
+html{
+    scroll-behavior: smooth;
+}
+body{
+margin: 0px;
+  background-color: rgb(8, 9, 27);
+color: aliceblue;
+    font-family: Arial, sans-serif;
+}
+.navbar{
+background-color: rgba(4, 4, 24, 0.95);
+    padding: 10px 26px;
+}
+.navbar-brand{
+font-weight: bolder;
+  letter-spacing: 2px;
+color: white;
+}
+.nav-link{
+  color: white;
+}
+.nav-link:hover{
+color: rgb(169, 133, 255);
+}
+a{
+color: white;
+text-decoration: none;
+}
+a:hover{
+    color: rgb(169, 133, 255);
+}
+
+#hm{
+display: flex;
+flex-direction: column;
+  color: white;
+background: linear-gradient(90deg, #08091b 5%, #08091bdc 48%, #08091b44),
+  url("https://images.unsplash.com/photo-1462331940025-496dfbfc7564?auto=format&fit=crop&w=1600&q=80") center/cover;
+    padding: 90px 26px 40px 26px;
+}
+.top{
+margin-top: 30px;
+margin-bottom: 18px;
+  color: rgb(110, 218, 245);
+font-size: small;
+letter-spacing: 4px;
+}
+.hw{
+  margin: -6px 0;
+color: white;
+font-size: 62px;
+  font-weight: 900;
+}
+.hp{
+margin: -6px 0;
+color: rgb(185, 140, 255);
+font-size: 62px;
+font-weight: 900;
+}
+.txt{
+color: #f5f5fbce;
+font-size: large;
+margin: 2px 0px;
+line-height: 24px;
+}
+.btns{
+display: flex;
+gap: 12px;
+margin-top: 20px;
+}
+.btn1{
+  border: 2px solid rgb(151, 93, 244);
+background-color: rgb(151, 93, 244);
+border-radius: 25px;
+padding: 12px 24px;
+color: white;
+display: inline-block;
+}
+.btn2{
+border: 2px solid rgb(151, 93, 244);
+  border-radius: 25px;
+padding: 12px 24px;
+color: white;
+display: inline-block;
+}
+.btn2:hover{
+background-color: rgb(151, 93, 244);
+color: white;
+}
+#s1{
+margin: 10px;
+margin-top: 40px;
+display: flex;
+justify-content: space-between;
+width: 500px;
+}
+#s2{
+margin: 0px 10px;
+display: flex;
+justify-content: space-between;
+width: 500px;
+color: #b6b8d3c2;
+margin-bottom: 30px;
+}
+.num{
+font-size: 28px;
+font-weight: bold;
+}
+
+section{
+padding: 40px 26px;
+}
+.lbl{
+color: rgb(104, 229, 255);
+letter-spacing: 3px;
+font-size: small;
+margin: 0;
+}
+.hd{
+font-size: 38px;
+margin: 10px 0px;
+}
+.lt{
+color: #b9b7ce;
+font-size: large;
+}
+
+.row1{
+display: flex;
+justify-content: space-evenly;
+flex-wrap: wrap;
+gap: 22px;
+margin-top: 25px;
+}
+.card1{
+width: 30%;
+min-width: 280px;
+background-color: rgb(20, 22, 48);
+border: 1px solid rgb(57, 51, 93);
+border-radius: 16px;
+overflow: hidden;
+transition: all 0.25s;
+}
+.card1:hover{
+transform: scale(1.03);
+}
+.pic{
+height: 180px;
+width: 100%;
+object-fit: cover;
+}
+.in{
+padding: 18px;
+}
+.t1{
+display: inline-block;
+padding: 5px 10px;
+border-radius: 20px;
+font-size: 12px;
+background-color: rgb(107, 75, 155);
+}
+.t2{
+display: inline-block;
+padding: 5px 10px;
+border-radius: 20px;
+font-size: 12px;
+background-color: rgb(23, 107, 85);
+}
+.t3{
+display: inline-block;
+padding: 5px 10px;
+border-radius: 20px;
+font-size: 12px;
+background-color: rgb(135, 61, 99);
+}
+.nt{
+margin-top: 12px;
+padding-top: 10px;
+border-top: 1px solid rgb(57, 51, 93);
+font-size: small;
+color: #d4d2e6;
+}
+
+#ob{
+display: flex;
+justify-content: space-evenly;
+gap: 20px;
+flex-wrap: wrap;
+margin-top: 20px;
+}
+.box{
+width: 28%;
+min-width: 250px;
+background-color: rgb(20, 22, 48);
+border: 1px solid rgb(57, 51, 93);
+border-radius: 15px;
+padding: 20px;
+}
+.n{
+color: rgb(104, 229, 255);
+font-size: 28px;
+font-weight: bold;
+}
+
+#fr{
+display: flex;
+justify-content: space-evenly;
+flex-wrap: wrap;
+gap: 20px;
+margin-top: 20px;
+}
+.fb{
+width: 45%;
+min-width: 280px;
+background-color: rgb(33, 22, 47);
+border: 1px solid rgb(117, 67, 110);
+border-radius: 15px;
+padding: 22px;
+}
+.fl{
+color: rgb(255, 155, 228);
+font-size: 12px;
+letter-spacing: 2px;
+}
+
+#stp{
+display: flex;
+justify-content: space-between;
+gap: 40px;
+flex-wrap: wrap;
+}
+#sl{
+width: 40%;
+min-width: 260px;
+}
+#sr{
+width: 52%;
+min-width: 280px;
+}
+.st{
+border-left: 2px solid rgb(139, 77, 232);
+padding: 0px 0px 20px 20px;
+margin-left: 6px;
+}
+
+#jn{
+margin: 20px 26px 40px 26px;
+background-color: rgb(20, 22, 48);
+border: 1px solid rgb(57, 51, 93);
+border-radius: 16px;
+padding: 28px;
+}
+#jf{
+display: flex;
+justify-content: space-between;
+gap: 30px;
+flex-wrap: wrap;
+}
+#jl{
+width: 40%;
+min-width: 260px;
+}
+#fa{
+width: 54%;
+min-width: 280px;
+}
+input{
+width: 96%;
+padding: 10px;
+margin-top: 5px;
+margin-bottom: 14px;
+border-radius: 8px;
+border: 1px solid rgb(81, 72, 117);
+background-color: rgb(9, 11, 32);
+color: white;
+font-size: medium;
+}
+select{
+width: 96%;
+padding: 10px;
+margin-top: 5px;
+margin-bottom: 14px;
+border-radius: 8px;
+border: 1px solid rgb(81, 72, 117);
+background-color: rgb(9, 11, 32);
+color: white;
+font-size: medium;
+}
+textarea{
+width: 96%;
+padding: 10px;
+margin-top: 5px;
+margin-bottom: 14px;
+border-radius: 8px;
+border: 1px solid rgb(81, 72, 117);
+background-color: rgb(9, 11, 32);
+color: white;
+font-size: medium;
+}
+#sub{
+background-color: rgb(139, 77, 232);
+color: white;
+border: none;
+border-radius: 25px;
+padding: 12px 24px;
+font-size: large;
+cursor: pointer;
+}
+#sub:hover{
+background-color: rgb(165, 107, 255);
+}
+
+footer{
+display: flex;
+justify-content: space-between;
+border-top: 1px solid rgb(57, 51, 93);
+padding: 25px 26px;
+color: #aaa7c2;
+font-size: 14px;
+flex-wrap: wrap;
+}
+</style>
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+    <div class="container-fluid">
+  <a class="navbar-brand" href="#hm">✦ ELSEWHERE</a>
+<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+      <span class="navbar-toggler-icon"></span>
+</button>
+    <div class="collapse navbar-collapse" id="menu">
+  <ul class="navbar-nav ms-auto">
+    <li class="nav-item"><a class="nav-link" href="#hm">Home</a></li>
+<li class="nav-item"><a class="nav-link" href="#wr">Worlds</a></li>
+        <li class="nav-item"><a class="nav-link" href="#ph">Phenomena</a></li>
+  <li class="nav-item"><a class="nav-link" href="#fls">Unknown Files</a></li>
+      <li class="nav-item"><a class="nav-link" href="#jn">Join Expedition</a></li>
+  </ul>
+    </div>
+</div>
+</nav>
+
+<main>
+<section id="hm">
+    <h6 class="top">INTERDIMENSIONAL EXPLORATION BUREAU</h6>
+  <h1 class="hw">THE FIELD GUIDE TO</h1>
+      <h1 class="hp">IMPOSSIBLE WORLDS.</h1>
+  <br>
+  <p class="txt">Somewhere beyond the edge of everything we know, reality takes a</p>
+    <p class="txt">different shape. Open the archive and find your next impossible destination.</p>
+<div class="btns">
+      <a href="#wr" class="btn1">Explore Worlds →</a>
+    <a href="#fls" class="btn2">Open Unknown Files</a>
+</div>
+    <div id="s1">
+<div class="num">06</div>
+      <div class="num" style="margin-right: 25px;">∞</div>
+  <div class="num" style="margin-right: 30px;">04</div>
+    </div>
+<div id="s2">
+    <div>Worlds</div>
+  <div>Dimensions</div>
+    <div>Mysteries</div>
+</div>
+</section>
+
+<section id="wr">
+  <p class="lbl">01 / THE ATLAS</p>
+    <h2 class="hd">Choose your impossible.</h2>
+<p class="lt">Every world follows its own rules. Some are beautiful. Some should remain untouched.</p>
+
+<div class="row1">
+    <div class="card1">
+  <img class="pic" src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=800&q=80">
+      <div class="in">
+  <span class="t1">UNSTABLE</span>
+    <h3>The Upside-Down Sea</h3>
+  <p class="lt">Oceans float above the sky. Rain travels upwards instead of falling.</p>
+    <small class="lt">Gravity: Reversed</small>
+  <p class="nt">Field Note: Water forms huge floating oceans above the atmosphere. Explorers must secure all equipment before leaving the landing platform.</p>
+      </div>
+</div>
+
+<div class="card1">
+  <img class="pic" src="https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=800&q=80">
+    <div class="in">
+      <span class="t3">RESTRICTED</span>
+  <h3>The Echo Gardens</h3>
+    <p class="lt">A forest that stores people's forgotten memories inside its trees.</p>
+  <small class="lt">Memory: Unstable</small>
+    <p class="nt">Field Note: The trees preserve memories as sound. Visitors may hear voices that feel familiar. Audio exposure is restricted.</p>
+    </div>
+</div>
+
+  <div class="card1">
+<img class="pic" src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=800&q=80">
+  <div class="in">
+    <span class="t2">SAFE-ISH</span>
+  <h3>The Glasswood</h3>
+    <p class="lt">A forest of living crystal trees that move when nobody is watching.</p>
+  <small class="lt">Material: Crystal</small>
+    <p class="nt">Field Note: Crystal organisms shift position when unobserved. Avoid breaking branches; fragments may grow and reassemble.</p>
+  </div>
+</div>
+
+<div class="card1">
+    <img class="pic" src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=800&q=80">
+  <div class="in">
+<span class="t1">UNSTABLE</span>
+    <h3>The Twenty-Fifth Hour</h3>
+  <p class="lt">A city where every day has one extra hour nobody remembers.</p>
+    <small class="lt">Time: Unstable</small>
+  <p class="nt">Field Note: Local clocks register a twenty-fifth hour. Events during this period disappear from nearby timelines.</p>
+  </div>
+</div>
+
+  <div class="card1">
+    <img class="pic" src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=800&q=80">
+<div class="in">
+  <span class="t2">SAFE-ISH</span>
+    <h3>The Cloud Whale</h3>
+  <p class="lt">A giant sky creature carries villages across an endless cloud ocean.</p>
+    <small class="lt">Lifeform: Megafauna</small>
+  <p class="nt">Field Note: A migrating giant creature carries small ecosystems on its back. Landing is allowed only at resting points.</p>
+</div>
+  </div>
+
+<div class="card1">
+  <img class="pic" src="https://images.unsplash.com/photo-1534796636912-3b95b3ab5986?auto=format&fit=crop&w=800&q=80">
+    <div class="in">
+  <span class="t3">FORBIDDEN</span>
+<h3>The Colourless Sun</h3>
+  <p class="lt">A world where sound becomes visible and silence creates shadows.</p>
+    <small class="lt">Light: Absent</small>
+  <p class="nt">Field Note: Visible colour is absent. Sound appears as luminous shapes. Explorers must remain connected to the observation beacon.</p>
+    </div>
+</div>
+</div>
+</section>
+
+<section id="ph">
+  <p class="lbl">02 / FIELD OBSERVATIONS</p>
+<h2 class="hd">Reality has exceptions.</h2>
+  <div id="ob">
+<div class="box">
+  <div class="n">01</div>
+    <h3>Reverse Rainfall</h3>
+  <p class="lt">Water rises from lakes and returns to clouds below the horizon.</p>
+</div>
+  <div class="box">
+<div class="n">02</div>
+  <h3>Memory Pollen</h3>
+    <p class="lt">One breath can trigger a memory belonging to someone else.</p>
+  </div>
+<div class="box">
+  <div class="n">03</div>
+    <h3>Independent Shadows</h3>
+  <p class="lt">Shadows move seconds before the objects that cast them.</p>
+</div>
+  </div>
+</section>
+
+<section id="fls">
+    <p class="lbl">03 / RESTRICTED ARCHIVE</p>
+  <h2 class="hd">The Unknown Files.</h2>
+<div id="fr">
+  <div class="fb">
+    <div class="fl">UNKNOWN FILE 001 · ACTIVE</div>
+  <h3>The Vanishing Planet</h3>
+    <p class="lt">A world that disappears from observation every 60 seconds, leaving its moon behind.</p>
+  </div>
+<div class="fb">
+    <div class="fl">UNKNOWN FILE 002 · UNRESOLVED</div>
+  <h3>The Backward Forest</h3>
+    <p class="lt">Trees grow from the canopy toward the soil. Fallen leaves return to branches at dawn.</p>
+</div>
+  <div class="fb">
+<div class="fl">UNKNOWN FILE 003 · TRACKING</div>
+  <h3>The Following Moon</h3>
+    <p class="lt">A moon that seems to follow individual visitors wherever they travel.</p>
+  </div>
+<div class="fb">
+  <div class="fl">UNKNOWN FILE 004 · DO NOT APPROACH</div>
+    <h3>The Silent Signal</h3>
+  <p class="lt">A signal received only when every instrument is switched off.</p>
+</div>
+</div>
+</section>
+
+<section id="stp">
+  <div id="sl">
+    <p class="lbl">04 / BEFORE YOU CROSS</p>
+  <h2 class="hd">Every journey begins with a question.</h2>
+    <p class="lt">Follow three simple steps before entering another world.</p>
+  </div>
+<div id="sr">
+  <div class="st">
+    <h3>01 — Select a world</h3>
+  <p class="lt">Read its field notes and known environmental conditions.</p>
+  </div>
+    <div class="st">
+  <h3>02 — Review the risk</h3>
+    <p class="lt">Check whether the destination is safe for an expedition.</p>
+    </div>
+  <div class="st">
+    <h3>03 — Register</h3>
+  <p class="lt">Submit your explorer profile and join the archive.</p>
+  </div>
+</div>
+</section>
+
+<section id="jn">
+<div id="jf">
+  <div id="jl">
+    <p class="lbl">05 / APPLICATION PORTAL</p>
+  <h2 class="hd">Your name belongs in the archive.</h2>
+    <p class="lt">Fill in this demo form to register as an imaginary explorer. It does not send or save your information.</p>
+  </div>
+<div id="fa">
+  <form>
+    <label>Explorer name</label><br>
+  <input type="text" required placeholder="Your name">
+
+<label>Email</label><br>
+  <input type="email" required placeholder="you@example.com">
+
+  <label>Destination</label><br>
+    <select required>
+  <option value="">Choose a world</option>
+    <option>Upside-Down Sea</option>
+  <option>Echo Gardens</option>
+    <option>Glasswood</option>
+  <option>Twenty-Fifth Hour</option>
+    <option>Cloud Whale</option>
+  <option>Colourless Sun</option>
+    </select>
+
+<label>Explorer role</label><br>
+  <select required>
+    <option value="">Choose role</option>
+  <option>Cartographer</option>
+    <option>Biologist</option>
+  <option>Time Observer</option>
+    <option>Researcher</option>
+  </select>
+
+  <label>Why do you want to explore?</label><br>
+    <textarea rows="3" placeholder="Write your reason..."></textarea>
+
+<button type="submit" id="sub">Submit Expedition Request →</button>
+  </form>
+</div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div>✦ ELSEWHERE — Field Guide to Impossible Worlds</div>
+<div>All worlds and discoveries are fictional.</div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
